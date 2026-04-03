@@ -1,0 +1,25 @@
+{% extends "main.html" %}
+{% block content %}
+<style>
+    .profile-container {
+        display: grid;
+        grid-template-columns: 1fr 3fr 1fr;
+        gap: 20px;
+    }
+</style>
+<h1>{{user.username}}</h1>
+
+<div class="profile-container">
+    <div>
+        {% include "base/topicscomponent.html" %}
+    </div>
+
+    <div>
+        {% include "base/feedcomponent.html" %}        
+    </div>
+
+    <div>
+        {% include "base/activitycomponent.html" %}        
+    </div>
+</div>
+{% endblock %}
